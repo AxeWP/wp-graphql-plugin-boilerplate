@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "716ceded5a5a8fc0e975cd3e734e6acb",
+    "content-hash": "8f6005e2c409592a8d9d8e95683759c9",
     "packages": [],
     "packages-dev": [
         {
@@ -119,16 +119,16 @@
         },
         {
             "name": "axepress/wp-graphql-stubs",
-            "version": "v2.28.0",
+            "version": "v2.29.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/AxeWP/wp-graphql-stubs.git",
-                "reference": "378d6804275c1a5c5925a008436eda08aecac4bd"
+                "reference": "94aed47407ab1e6bd952e8bab450107e4586cfec"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/AxeWP/wp-graphql-stubs/zipball/378d6804275c1a5c5925a008436eda08aecac4bd",
-                "reference": "378d6804275c1a5c5925a008436eda08aecac4bd",
+                "url": "https://api.github.com/repos/AxeWP/wp-graphql-stubs/zipball/94aed47407ab1e6bd952e8bab450107e4586cfec",
+                "reference": "94aed47407ab1e6bd952e8bab450107e4586cfec",
                 "shasum": ""
             },
             "require": {
@@ -160,7 +160,7 @@
             ],
             "support": {
                 "issues": "https://github.com/AxeWP/wp-graphql-stubs/issues",
-                "source": "https://github.com/AxeWP/wp-graphql-stubs/tree/v2.28.0"
+                "source": "https://github.com/AxeWP/wp-graphql-stubs/tree/v2.29.0"
             },
             "funding": [
                 {
@@ -168,7 +168,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-12T19:48:36+00:00"
+            "time": "2026-11-21T06:52:42+00:00"
         },
         {
             "name": "composer/ca-bundle",
@@ -1865,11 +1865,11 @@
         },
         {
             "name": "phpstan/phpstan",
-            "version": "2.3.5",
+            "version": "2.3.7",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/645a1bd6bead15fc1b8474137467961d0fa30a79",
-                "reference": "645a1bd6bead15fc1b8474137467961d0fa30a79",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/90c91c2498849ab8cc4e873864bbf1cb2bf6ea12",
+                "reference": "90c91c2498849ab8cc4e873864bbf1cb2bf6ea12",
                 "shasum": ""
             },
             "require": {
@@ -1925,7 +1925,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-03T12:14:22+00:00"
+            "time": "2026-11-19T10:31:11+00:00"
         },
         {
             "name": "phpstan/phpstan-deprecation-rules",
