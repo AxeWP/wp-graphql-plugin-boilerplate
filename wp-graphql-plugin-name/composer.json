@@ -22,10 +22,10 @@
 	},
 	"require-dev": {
 		"axepress/wp-graphql-cs": "^2.0.0",
-		"axepress/wp-graphql-stubs": "^2.29.0",
-		"phpstan/extension-installer": "^1.1",
+		"axepress/wp-graphql-stubs": "^2.30.0",
+		"phpstan/extension-installer": "^1.4",
 		"phpstan/phpstan": "^2.3",
-		"phpstan/phpstan-deprecation-rules": "^2.0.6",
+		"phpstan/phpstan-deprecation-rules": "^2.0.7",
 		"phpstan/phpstan-phpunit": "^2.1",
 		"phpunit/phpunit": "^9.0",
 		"szepeviktor/phpstan-wordpress": "^2.0",
