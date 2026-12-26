@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "441a6ab22ab1c8ec7331ff0fd441c0b8",
+    "content-hash": "9cb3deebc37c4b0c5a1ce3c243175934",
     "packages": [],
     "packages-dev": [
         {
@@ -119,16 +119,16 @@
         },
         {
             "name": "axepress/wp-graphql-stubs",
-            "version": "v2.30.0",
+            "version": "v2.32.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/AxeWP/wp-graphql-stubs.git",
-                "reference": "7d8466feb042560f42e2e73ade08a692fada0225"
+                "reference": "9ed81fb3f5db9bbc0af049a745fb6e231885f86b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/AxeWP/wp-graphql-stubs/zipball/7d8466feb042560f42e2e73ade08a692fada0225",
-                "reference": "7d8466feb042560f42e2e73ade08a692fada0225",
+                "url": "https://api.github.com/repos/AxeWP/wp-graphql-stubs/zipball/9ed81fb3f5db9bbc0af049a745fb6e231885f86b",
+                "reference": "9ed81fb3f5db9bbc0af049a745fb6e231885f86b",
                 "shasum": ""
             },
             "require": {
@@ -160,7 +160,7 @@
             ],
             "support": {
                 "issues": "https://github.com/AxeWP/wp-graphql-stubs/issues",
-                "source": "https://github.com/AxeWP/wp-graphql-stubs/tree/v2.30.0"
+                "source": "https://github.com/AxeWP/wp-graphql-stubs/tree/v2.32.0"
             },
             "funding": [
                 {
@@ -168,7 +168,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-04T13:21:40+00:00"
+            "time": "2026-12-19T04:53:33+00:00"
         },
         {
             "name": "composer/ca-bundle",
